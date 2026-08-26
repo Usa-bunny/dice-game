@@ -1,75 +1,20 @@
-# 📁 Dice Game
-> a fun and interactive dice game for two players
-**Dice Game** is a classic board-game style application where players take turns rolling a dice to accumulate points. Be careful – roll a 1 and you lose your turn's points!
----
+# Dice-game
 
-## ✨ Features
-
--✸☌ **Two Player Mode** – Play with a friend on the same device
-- ✸☌ **Roll the Dice** – Click to roll and accumulate points
-- 🌀 **Hold Points** — Save your current score
-- 🌀 **Lose All** — Roll a 1 and lose your turn's points
--✄● **Responsive Design** – Works on all screen sizes
-
----
-
-## 🚀 Technologies
-
-<a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="https://img.shields.io/badge/HTML5-E13426?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/></a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="https://img.shields.io/badge/CSS3-1572BA?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/></a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://img.shields.io/badge/JavaScript-FCA014?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/></a>
-
----
-
-## 🚀 How to Play
-
-1. **Roll the Dice** – Click the ‘Roll Dice’ button to roll a random number (1-6)
-- If you roll anything except 1: the number is added to your **current score**
-- If you roll a 1: your **current score is lost** and it’s the next player's turn
-- Click **Hold** – Save your current score to your **global score** and switch turns
-- **First player to reach 100 points wins!**
-
-— *'Why would I hold?' - If you keep rolling, you might roll a 1 and lose everything!
+> Game Dice with Advanced DOM Manipulation
+This project demonstrates advanced JavaScript Dom.
 
 ---
 
 ## 🚀 Getting Started
-1. Clone this repository:
+
+### Installation
+1. Clone the repository:
 ~~~bash
 git clone https://github.com/Usa-bunny/Dice-game.git
 cd Dice-game
 ~~~
 2. Open `index.html` in your browser.
----
-
-## 📁 Project Structure
-
-```
-Dice-game/
-└── index.html      # Main Game Page
-├── style.css       # Styles
-- Beautiful gradient background
-- Player panels
-└── script.js       # Game Logic
-└── dice-*(.png)    # Dice image assets (0-6)
-```
 
 ---
 
-## 🎙 Learning Outcomes
-
--✅ Implemented **random dice rolls** with dynamic image updates
--✅ Managed **game state*(* for two players
--✅ Practiced **DOM manipulation** for updating scores
-- ✅ Learned **event handling** for game controls
-- ✅ Implemented **player turn logic**
-
----
-
-## 📙 References
-
-Built as part of "The Complete JavaScript Course" by **Jonas Schmedtmann**.
-
----
-
-<p align="center">❤ <strong>Created by <a href="https://github.com/Usa-bunny">Usa-bunny</a></strong></p>
+<p align="center">🎮 <strong>Created by <a href="https://github.com/Usa-bunny">Usa-bunny</a></strong></p>
